@@ -14,7 +14,8 @@
 
 ---
 
-## 🧑‍💻 About Me I'm a **Full Stack Developer with 1+ year of professional experience**, building production web applications end-to-end with **TypeScript** — using **Node.js / Express** and **Python / FastAPI** alongside **MongoDB, PostgreSQL, MySQL, Redis & Prisma** on the backend, and **React / Next.js / Redux** on the frontend. I care about clean architecture, type safety, and shipping features that work reliably in production.
+## 🧑‍💻 About Me 
+I'm a **Full Stack Developer with 1+ year of professional experience**, building production web applications end-to-end with **TypeScript** — using **Node.js / Express** and **Python / FastAPI** alongside **MongoDB, PostgreSQL, MySQL, Redis & Prisma** on the backend, and **React / Next.js / Redux** on the frontend. I care about clean architecture, type safety, and shipping features that work reliably in production.
 
 - 🔐 Built **authentication & authorization** systems (JWT, refresh tokens, role-based access, OTP/email verification)
 - 💳 Integrated **payment gateways & subscriptions** into real products
