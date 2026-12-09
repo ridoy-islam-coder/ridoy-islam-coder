@@ -14,7 +14,7 @@
 
 ---
 
-## 🧑‍💻 About MeI'm a **Full Stack Developer with 1+ year of professional experience**, building production web applications end-to-end with **TypeScript** — using **Node.js / Express** and **Python / FastAPI** alongside **MongoDB, PostgreSQL, MySQL, Redis & Prisma** on the backend, and **React / Next.js / Redux** on the frontend. I care about clean architecture, type safety, and shipping features that work reliably in production.
+## 🧑‍💻 About Me I'm a **Full Stack Developer with 1+ year of professional experience**, building production web applications end-to-end with **TypeScript** — using **Node.js / Express** and **Python / FastAPI** alongside **MongoDB, PostgreSQL, MySQL, Redis & Prisma** on the backend, and **React / Next.js / Redux** on the frontend. I care about clean architecture, type safety, and shipping features that work reliably in production.
 
 - 🔐 Built **authentication & authorization** systems (JWT, refresh tokens, role-based access, OTP/email verification)
 - 💳 Integrated **payment gateways & subscriptions** into real products
@@ -176,7 +176,7 @@
 
 ### 🏢 Professional Work (built at my company)
 
-#### 🛹 [Skatrium — Skating Business & Events Platform](https://github.com/ridoy-islam-coder/skatrium-backend-part) &nbsp; ![Live](https://play.google.com/store/apps/details?id=com.skatriumltd.skatriumapp)
+#### 🛹 [Skatrium — Skating Business & Events Platform](https://github.com/ridoy-islam-coder/skatrium-backend-part) &nbsp; ![![Live](https://img.shields.io/badge/Live-Play_Store-success?style=flat-square)](https://play.google.com/store/apps/details?id=com.skatriumltd.skatriumapp)
 Backend for a skating community platform connecting skaters, businesses and events.
 - 🏬 Business profiles & business views, categories and sub-categories
 - 📅 Event management, event wishlists, reviews & reports
@@ -186,7 +186,7 @@ Backend for a skating community platform connecting skaters, businesses and even
 
 `TypeScript` `Node.js` `Express` `MongoDB` `Stripe` `AWS S3` `Firebase` `Zod`
 
-#### 🗂️ [Aaronlaroc — Personal Information Vault API](https://github.com/ridoy-islam-coder/aaronlaroc-backend-api) &nbsp; ![Live](https://www.myplaneer.com/)
+#### 🗂️ [Aaronlaroc — Personal Information Vault API](https://github.com/ridoy-islam-coder/aaronlaroc-backend-api) &nbsp; ![![Live](https://img.shields.io/badge/Live-Website-success?style=flat-square)](https://www.myplaneer.com/)
 Secure API for storing and managing a user's important life information in one place.
 - 🗃️ Modules for **financial, medical, home/auto, social** information and reports
 - 💳 Stripe subscription packages & billing
