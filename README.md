@@ -14,9 +14,7 @@
 
 ---
 
-## 🧑‍💻 About Me
-
-I'm a **Full Stack Developer with 1+ year of professional experience**, building production web applications end-to-end with **TypeScript** — **Node.js / Express** with **MongoDB, PostgreSQL, MySQL, Redis & Prisma** on the backend and **React / Next.js / Redux** on the frontend. I care about clean architecture, type safety and shipping features that work reliably in production.
+## 🧑‍💻 About MeI'm a **Full Stack Developer with 1+ year of professional experience**, building production web applications end-to-end with **TypeScript** — using **Node.js / Express** and **Python / FastAPI** alongside **MongoDB, PostgreSQL, MySQL, Redis & Prisma** on the backend, and **React / Next.js / Redux** on the frontend. I care about clean architecture, type safety, and shipping features that work reliably in production.
 
 - 🔐 Built **authentication & authorization** systems (JWT, refresh tokens, role-based access, OTP/email verification)
 - 💳 Integrated **payment gateways & subscriptions** into real products
@@ -33,7 +31,7 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 
 ## 💼 Experience
 
-**Full Stack Developer** — _[CSparkTech Agency]_ &nbsp;|&nbsp; _[ 1 Year] – Present_
+**Full Stack Developer** — *SparkTech Agency* &nbsp;|&nbsp; *1 Year*
 - Built and maintained full stack features using TypeScript, Node.js, Express, MongoDB/Mongoose and React/Next.js
 - Designed REST APIs for auth, payments, file uploads and event management in production apps
 - Developed responsive UI components and integrated them with backend APIs
@@ -60,7 +58,7 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
   <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white" />
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" />
@@ -178,17 +176,7 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 
 ### 🏢 Professional Work (built at my company)
 
-#### 🎟️ [Higgibod — Events, Tickets & Marketplace Backend](https://github.com/ridoy-islam-coder/higgibod-flutterflow-backend-part) &nbsp; ![Live](https://img.shields.io/badge/Status-Live-success?style=flat-square)
-Backend for a FlutterFlow mobile app where users discover events, buy tickets and shop products.
-- 🔐 Auth with JWT, **Google & Apple Sign-In**, role-based access
-- 🎫 Events, categories, **QR-code tickets**, wishlists, reviews & reports, follow system
-- 🛒 Product marketplace — cart, orders, promo codes, product categories
-- 💳 **Stripe payments & subscription plans**, Apple in-app receipt verification, seller balance & withdrawals
-- 🔔 Firebase push notifications, AWS S3 file uploads, email, PDF generation, admin dashboard
-
-`TypeScript` `Node.js` `Express` `MongoDB` `Mongoose` `Stripe` `AWS S3` `Firebase` `Zod`
-
-#### 🛹 [Skatrium — Skating Business & Events Platform](https://github.com/ridoy-islam-coder/skatrium-backend-part) &nbsp; ![Live](https://img.shields.io/badge/Status-Live-success?style=flat-square)
+#### 🛹 [Skatrium — Skating Business & Events Platform](https://github.com/ridoy-islam-coder/skatrium-backend-part) &nbsp; ![Live](https://play.google.com/store/apps/details?id=com.skatriumltd.skatriumapp)
 Backend for a skating community platform connecting skaters, businesses and events.
 - 🏬 Business profiles & business views, categories and sub-categories
 - 📅 Event management, event wishlists, reviews & reports
@@ -198,7 +186,7 @@ Backend for a skating community platform connecting skaters, businesses and even
 
 `TypeScript` `Node.js` `Express` `MongoDB` `Stripe` `AWS S3` `Firebase` `Zod`
 
-#### 🗂️ [Aaronlaroc — Personal Information Vault API](https://github.com/ridoy-islam-coder/aaronlaroc-backend-api) &nbsp; ![Live](https://img.shields.io/badge/Status-Live-success?style=flat-square)
+#### 🗂️ [Aaronlaroc — Personal Information Vault API](https://github.com/ridoy-islam-coder/aaronlaroc-backend-api) &nbsp; ![Live](https://www.myplaneer.com/)
 Secure API for storing and managing a user's important life information in one place.
 - 🗃️ Modules for **financial, medical, home/auto, social** information and reports
 - 💳 Stripe subscription packages & billing
@@ -207,6 +195,16 @@ Secure API for storing and managing a user's important life information in one p
 - ☁️ Serverless deployment
 
 `TypeScript` `Node.js` `Express` `MongoDB` `Stripe` `Twilio` `Winston` `Zod`
+
+#### 🎟️ [Higgibod — Events, Tickets & Marketplace Backend](https://github.com/ridoy-islam-coder/higgibod-flutterflow-backend-part) &nbsp; ![Live](https://img.shields.io/badge/Status-Live-success?style=flat-square)
+Backend for a FlutterFlow mobile app where users discover events, buy tickets and shop products.
+- 🔐 Auth with JWT, **Google & Apple Sign-In**, role-based access
+- 🎫 Events, categories, **QR-code tickets**, wishlists, reviews & reports, follow system
+- 🛒 Product marketplace — cart, orders, promo codes, product categories
+- 💳 **Stripe payments & subscription plans**, Apple in-app receipt verification, seller balance & withdrawals
+- 🔔 Firebase push notifications, AWS S3 file uploads, email, PDF generation, admin dashboard
+
+`TypeScript` `Node.js` `Express` `MongoDB` `Mongoose` `Stripe` `AWS S3` `Firebase` `Zod`
 
 #### 🚚 [Altes077 — Trucking & Ride Application Backend](https://github.com/ridoy-islam-coder/altes077-trucking-application) &nbsp; ![Testing](https://img.shields.io/badge/Status-In_Testing-orange?style=flat-square)
 Backend for a trucking/ride-booking app connecting customers with drivers.
