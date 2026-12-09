@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Md Ridoy Islam 👋</h1>
-<h3 align="center">Full Stack Developer · TypeScript · React · Next.js · Node.js · MongoDB</h3>
+<h3 align="center">Full Stack Developer · TypeScript · Node.js · MongoDB . Python . PostgreSQL . FastAPI . React · Next.js </h3>
 
 <p align="center">
   <a href="https://personal-portfolio-hridoy-islam.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
@@ -33,7 +33,7 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 
 ## 💼 Experience
 
-**Full Stack Developer** — _[Company Name]_ &nbsp;|&nbsp; _[Month Year] – Present_
+**Full Stack Developer** — _[CSparkTech Agency]_ &nbsp;|&nbsp; _[ 1 Year] – Present_
 - Built and maintained full stack features using TypeScript, Node.js, Express, MongoDB/Mongoose and React/Next.js
 - Designed REST APIs for auth, payments, file uploads and event management in production apps
 - Developed responsive UI components and integrated them with backend APIs
@@ -49,15 +49,17 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 <p>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  
 </p>
 
 **Frontend**
 <p>
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white" />
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white" />
   <img src="https://img.shields.io/badge/Bootstrap-8511FA?style=for-the-badge&logo=bootstrap&logoColor=white" />
@@ -73,6 +75,8 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
   <img src="https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white" />
   <img src="https://img.shields.io/badge/Socket.io-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
   <img src="https://img.shields.io/badge/Zod-3E67B1?style=for-the-badge&logo=zod&logoColor=white" />
+  <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" />
+  <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white" />
 </p>
 
 **Integrations & Services**
@@ -83,6 +87,8 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
   <img src="https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white" />
   <img src="https://img.shields.io/badge/Google_Sign--In-4285F4?style=for-the-badge&logo=google&logoColor=white" />
   <img src="https://img.shields.io/badge/Apple_Sign--In-000000?style=for-the-badge&logo=apple&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />
 </p>
 
 **Database**
@@ -117,6 +123,8 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 **Architecture & System Design**
 <p>
   <img src="https://img.shields.io/badge/Microservices-FF6F00?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Modular_Monolith-2E7D32?style=for-the-badge&logo=codepen&logoColor=white" />
+  <img src="https://img.shields.io/badge/Monolithic_Architecture-37474F?style=for-the-badge&logo=buffer&logoColor=white" />
   <img src="https://img.shields.io/badge/System_Design-0A66C2?style=for-the-badge&logo=diagramsdotnet&logoColor=white" />
   <img src="https://img.shields.io/badge/Application_Architecture-6E40C9?style=for-the-badge&logo=databricks&logoColor=white" />
   <img src="https://img.shields.io/badge/REST_API_Design-009688?style=for-the-badge&logo=swagger&logoColor=white" />
@@ -142,8 +150,6 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 📚 **Currently enrolled:** [Forward Deployed Engineering Bootcamp](https://ostad.app/course/forward-deployed-engineering-bootcamp) — Ostad _(22-week program, in progress)_
 > Learning to build and deploy production AI systems: typed Python & FastAPI backends, PostgreSQL, data integration & ETL, eval harnesses, RAG & agent architecture, MCP, LLM security (OWASP LLM Top 10) and constrained deployments.
 
-- 🐍 **Python** — writing clean, idiomatic Python for backend services
-- ⚡ **FastAPI** — building async REST APIs with Pydantic validation and auto-generated OpenAPI docs
 <!-- - 🔹 **[New Skill]** — one line about what you're doing with it -->
 
 ---
@@ -156,9 +162,9 @@ I'm a **Full Stack Developer with 1+ year of professional experience**, building
 - Trade-offs for scalability, maintainability and reliability
 
 **Practical Microservices** — Stack Learner
-- Built a robust e-commerce application using microservice architecture (project below)
+- Built a robust e-commerce application using microservice architecture 
 
-**Mastering Claude: Build Agents, Skills & AI Coworkers** — [Ostad](https://ostad.app/course/recorded-claude-cowork)
+**Mastering Claude: Build Agents, Skills & AI Coworkers** 
 - Prompt engineering & AI workflow design with Claude
 - Claude Projects, Memory & knowledge bases
 - Artifacts — building mini apps & business tools
